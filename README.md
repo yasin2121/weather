@@ -1,53 +1,115 @@
-# React App
+# Hava Durumu Uygulaması (Weather App)
 
-This is a simple React application that serves as a starting point for building your own projects.
+Modern ve kullanıcı dostu bir hava durumu uygulaması. OpenWeatherMap API'sini kullanarak gerçek zamanlı hava durumu bilgilerini gösterir.
 
-## Project Structure
+## 🌟 Özellikler
 
-The project is organized as follows:
+- **Şehir Arama**: Herhangi bir şehrin hava durumunu arayabilirsiniz
+- **Konum Bazlı Hava Durumu**: Mevcut konumunuzun hava durumunu otomatik olarak gösterir
+- **Detaylı Bilgiler**: Sıcaklık, nem, rüzgar hızı, basınç ve görüş mesafesi
+- **Türkçe Arayüz**: Tamamen Türkçe kullanıcı arayüzü
+- **Responsive Tasarım**: Mobil ve masaüstü cihazlarda mükemmel çalışır
+- **Mock Data Desteği**: API anahtarı olmadan da çalışır (örnek verilerle)
 
-```
-react-app
-├── public
-│   └── index.html        # Main HTML file for the React application
-├── src
-│   ├── components        # Directory for React components
-│   │   └── index.js      # Exports components for use in the application
-│   ├── App.js            # Main application component
-│   ├── App.css           # Styles for the App component
-│   ├── index.js          # Entry point of the React application
-│   └── index.css         # Global styles for the application
-├── package.json          # Configuration file for npm
-├── .gitignore            # Specifies files to ignore by Git
-└── README.md             # Documentation for the project
+## 🚀 Kullanım
+
+### 1. Projeyi İndirin
+```bash
+git clone <repository-url>
+cd weather
 ```
 
-## Getting Started
+### 2. Bağımlılıkları Yükleyin
+```bash
+npm install
+```
 
-To get started with this project, follow these steps:
+### 3. API Anahtarı Ayarlayın (Opsiyonel)
 
-1. **Clone the repository:**
-   ```
-   git clone <repository-url>
-   cd react-app
-   ```
+Ücretsiz API anahtarı almak için [OpenWeatherMap](https://openweathermap.org/api) sitesine kayıt olun.
 
-2. **Install dependencies:**
-   ```
-   npm install
-   ```
+`.env` dosyasını düzenleyin:
+```env
+REACT_APP_WEATHER_API_KEY=your_api_key_here
+```
 
-3. **Run the application:**
-   ```
-   npm start
-   ```
+**Not:** API anahtarı olmadan da uygulama çalışır (örnek verilerle).
 
-The application will be available at `http://localhost:3000`.
+### 4. Uygulamayı Çalıştırın
+```bash
+npm start
+```
 
-## Usage
+Uygulama `http://localhost:3000` adresinde çalışacaktır.
 
-You can modify the components in the `src/components` directory to create your own UI. The main application logic can be found in `src/App.js`.
+## 📁 Proje Yapısı
 
-## Contributing
+```
+weather/
+├── public/
+│   └── index.html              # Ana HTML dosyası
+├── src/
+│   ├── components/             # React bileşenleri
+│   │   ├── SearchForm.js       # Arama formu bileşeni
+│   │   ├── SearchForm.css      # Arama formu stilleri
+│   │   ├── WeatherCard.js      # Hava durumu kartı bileşeni
+│   │   └── WeatherCard.css     # Hava durumu kartı stilleri
+│   ├── services/               # API servisleri
+│   │   └── weatherApi.js       # OpenWeatherMap API servisi
+│   ├── App.js                  # Ana uygulama bileşeni
+│   ├── App.css                 # Ana uygulama stilleri
+│   ├── index.js                # Uygulama giriş noktası
+│   └── index.css               # Global stiller
+├── .env                        # Çevre değişkenleri
+├── package.json                # NPM yapılandırması
+└── README.md                   # Proje belgelendirmesi
+```
 
-Feel free to submit issues or pull requests if you have suggestions or improvements for this project.
+## 🎨 Ekran Görüntüleri
+
+### Ana Sayfa
+![Ana Sayfa](https://github.com/user-attachments/assets/246f76dc-93a2-40f7-98d9-db74c1b82c60)
+
+### Hava Durumu Bilgileri
+![Hava Durumu](https://github.com/user-attachments/assets/d303230b-9439-4f8c-b3a0-b186657725e4)
+
+## 🛠️ Teknolojiler
+
+- **React 18**: Modern React hooks ile
+- **OpenWeatherMap API**: Hava durumu verileri
+- **CSS3**: Modern styling ve animasyonlar
+- **HTML5 Geolocation**: Otomatik konum tespiti
+
+## 📱 Kullanım Kılavuzu
+
+1. **Otomatik Konum**: Uygulama açıldığında mevcut konumunuzun hava durumunu gösterir
+2. **Şehir Arama**: Arama kutusuna şehir adı yazıp arama yapabilirsiniz
+3. **Detaylı Bilgiler**: Hava durumu kartında sıcaklık, nem, rüzgar ve diğer bilgileri görürsünüz
+
+## 🔧 Geliştirme
+
+### Test Çalıştırma
+```bash
+npm test
+```
+
+### Production Build
+```bash
+npm run build
+```
+
+## 🤝 Katkıda Bulunma
+
+1. Fork yapın
+2. Feature branch oluşturun (`git checkout -b feature/amazing-feature`)
+3. Commit yapın (`git commit -m 'Add some amazing feature'`)
+4. Branch'i push edin (`git push origin feature/amazing-feature`)
+5. Pull Request açın
+
+## 📄 Lisans
+
+Bu proje MIT lisansı altında lisanslanmıştır.
+
+## 🆘 Destek
+
+Sorunlar için [Issues](../../issues) sayfasını kullanabilirsiniz.

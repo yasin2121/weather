@@ -1,0 +1,38 @@
+import React, { useState } from 'react';
+import './SearchForm.css';
+
+const SearchForm = ({ onSearch, loading }) => {
+  const [city, setCity] = useState('');
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (city.trim()) {
+      onSearch(city.trim());
+      setCity('');
+    }
+  };
+
+  return (
+    <form className="search-form" onSubmit={handleSubmit}>
+      <div className="search-input-group">
+        <input
+          type="text"
+          value={city}
+          onChange={(e) => setCity(e.target.value)}
+          placeholder="Şehir adı girin..."
+          className="search-input"
+          disabled={loading}
+        />
+        <button 
+          type="submit" 
+          className="search-button"
+          disabled={loading || !city.trim()}
+        >
+          🔍
+        </button>
+      </div>
+    </form>
+  );
+};
+
+export default SearchForm;
