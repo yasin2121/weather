@@ -1,0 +1,43 @@
+.search-form {
+  margin-bottom: 30px;
+}
+
+.search-input-group {
+  display: flex;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.search-input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background: white;
+}
+
+.search-input:disabled {
+  background: #f1f2f6;
+  color: #999;
+}
+
+.search-button {
+  padding: 15px 20px;
+  border: none;
+  background: #74b9ff;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover:not(:disabled) {
+  background: #0984e3;
+}
+
+.search-button:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
